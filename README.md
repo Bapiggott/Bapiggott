@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Brett%20Apiggott&fontSize=55&fontColor=58a6ff&fontAlignY=38&desc=CS%20Student%20%7C%20AI%20%26%20UAV%20Researcher&descSize=18&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Brett%20A.%20Piggott&fontSize=55&fontColor=58a6ff&fontAlignY=38&desc=CS%20%2B%20Math%20%7C%20AI%20Researcher&descSize=18&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%2B+UAV+%3D+The+Future+of+Autonomy;Building+Agentic+Systems+with+LLMs;CS+Undergrad+%40+Oakland+University;Open+to+Collaborate+on+AI+%26+Drone+Projects)](https://git.io/typing-svg)
 
@@ -12,10 +12,11 @@
 
 - 🎓 **Computer Science** (AI specialization) + **Mathematics** double major at **Oakland University**
 - 🔬 Currently researching **Alzheimer's disease progression** — multimodal neuroimaging + ML pipelines using the ADNI dataset
-<!--- 🧠 Interested in **disease modeling**, **graph inference**, **Neural ODEs**, and **longitudinal prediction** -->
+- 🧠 Interested in **disease modeling**, **graph inference**, **Neural ODEs**, and **longitudinal prediction**\
 - 🚁 Past research in **UAV security** and **LLM-driven autonomous systems** — still a strong interest
 - 🌱 Exploring **multimodal ML**, **LLM reasoning**, and **AI agents** across both research areas
 - 📬 Reach me at **brettapiggott@gmail.com** — open to AI, neuroscience, UAV, or open-source collabs
+
 
 ---
 
@@ -56,12 +57,6 @@
 | 🔐 **Secure UAV Comms** | Researching ML-based threat detection in UAV data networks |
 | 📦 **Dataset Creation** | Building drone command datasets from real-world and simulated flight data |
 
----
-
-## 📚 Recent Reading
-
-- 📄 **Why Text Prevails: Vision May Undermine Multimodal Medical Decision Making** *(Presentation complete)*
-- 📄 **LLM Enhanced Graph Inference for Long-Term Disease Progression Modelling** *(Presentation pending)*
 
 ---
 
