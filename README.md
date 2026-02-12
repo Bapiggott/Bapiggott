@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Brett%20A.%20Piggott&fontSize=55&fontColor=58a6ff&fontAlignY=38&desc=CS%20%2B%20Math%20%7C%20AI%20Researcher&descSize=18&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%2B+UAV+%3D+The+Future+of+Autonomy;Building+Agentic+Systems+with+LLMs;CS+Undergrad+%40+Oakland+University;Open+to+Collaborate+on+AI+%26+Drone+Projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Neuroimaging+%2B+ML+%3D+Alzheimer%27s+Research;Building+Agentic+Systems+with+LLMs;CS+Undergrad+%40+Oakland+University;AI+%2B+Math+%3D+Understanding+Disease;Open+to+Collaborate+on+AI+%26+Neuroimaging+Projects)](https://git.io/typing-svg)
 
 </div>
 
