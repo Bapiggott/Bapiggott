@@ -12,7 +12,7 @@
 
 - 🎓 **Computer Science** (AI specialization) + **Mathematics** double major at **Oakland University**
 - 🔬 Currently researching **Alzheimer's disease progression** — multimodal neuroimaging + ML pipelines using the ADNI dataset
-- 🧠 Interested in **disease modeling**, **graph inference**, **Neural ODEs**, and **longitudinal prediction**\
+- 🧠 Interested in **disease modeling**, **graph inference**, **Neural ODEs**, and **longitudinal prediction**
 - 🚁 Past research in **UAV security** and **LLM-driven autonomous systems** — still a strong interest
 - 🌱 Exploring **multimodal ML**, **LLM reasoning**, and **AI agents** across both research areas
 - 📬 Reach me at **brettapiggott@gmail.com** — open to AI, neuroscience, UAV, or open-source collabs
