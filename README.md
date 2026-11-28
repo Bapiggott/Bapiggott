@@ -52,7 +52,7 @@
 
 | Project | Description |
 |--------|-------------|
-| 🧠 **Alzheimer's Progression ML** | Multimodal neuroimaging pipeline using ADNI dataset — DICOM → NIfTI → ML models |
+| 🧠 **Alzheimer's Progression ML** | Multimodal neuroimaging pipeline using ADNI dataset |
 | 🚁 **LLM-Driven UAV Control** | Agentic systems using LLMs for autonomous drone navigation and decision-making |
 | 🔐 **Secure UAV Comms** | Researching ML-based threat detection in UAV data networks |
 | 📦 **Dataset Creation** | Building drone command datasets from real-world and simulated flight data |
